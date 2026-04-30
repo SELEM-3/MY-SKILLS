@@ -1,0 +1,390 @@
+/* Navbar Styles */
+.navbar {
+  background-color: var(--bg-card);
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+}
+
+.navbar-container {
+  width: 100%;
+  padding: 10px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.nav-logo-wrapper {
+  height: 60px;
+  width: 200px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.nav-logo {
+  height: 140px; /* larger height to crop empty space */
+  object-fit: cover;
+  object-position: center;
+}
+
+.app-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  position: relative;
+}
+
+.bg-animation-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  opacity: 1;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.spin-animation {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Cover the whole screen */
+  /* Remove spinning animation since it's a full-screen pattern now */
+}
+
+
+.app-header {
+  text-align: center;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-logo {
+  height: 65px;
+  margin-bottom: 15px;
+  object-fit: contain;
+}
+
+.app-header h1 {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.app-header p {
+  font-size: 1.1rem;
+  color: var(--text-body);
+  opacity: 0.8;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Form Styles */
+.form-card {
+  background: var(--bg-card);
+  padding: 24px;
+  border-radius: var(--border-radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.form-title {
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-group-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.btn-primary {
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  padding: 12px 24px;
+  border-radius: var(--border-radius-sm);
+  font-weight: 600;
+  align-self: flex-end;
+  margin-top: 28px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(108, 99, 255, 0.3);
+}
+
+/* Filter Styles */
+.filter-section {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  background: var(--bg-card);
+  padding: 16px 24px;
+  border-radius: var(--border-radius-sm);
+  box-shadow: var(--shadow-sm);
+  flex-wrap: wrap;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.filter-group label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* List Styles */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--bg-card);
+  border-radius: var(--border-radius-md);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.empty-state svg {
+  color: #ccc;
+}
+
+.empty-state h3 {
+  font-size: 1.2rem;
+  color: var(--text-heading);
+}
+
+.empty-state p {
+  color: var(--text-body);
+}
+
+/* Card Styles */
+.skill-card {
+  background: var(--bg-card);
+  border-radius: var(--border-radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-md);
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.skill-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.skill-icon-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.skill-icon-bg {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon-bg-offer { background: rgba(108, 99, 255, 0.1); color: var(--primary); }
+.icon-bg-want { background: rgba(0, 201, 167, 0.1); color: var(--secondary); }
+
+.skill-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  word-break: break-word;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--border-radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a0a0a0;
+  background: #f8f9fa;
+}
+
+.btn-icon:hover {
+  background: #e9ecef;
+  color: var(--dark);
+}
+
+.btn-icon.delete:hover {
+  color: #e74c3c;
+  background: #fdf2f2;
+}
+
+.tags-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tag-type-offer {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+.tag-type-want {
+  background-color: var(--secondary);
+  color: var(--white);
+}
+
+.tag-level-beginner { background: #e0f2fe; color: #0284c7; }
+.tag-level-intermediate { background: #fef08a; color: #854d0e; }
+.tag-level-advanced { background: #fce7f3; color: #be185d; }
+
+@media (max-width: 768px) {
+  .app-container {
+    padding: 20px 15px;
+  }
+  
+  .form-group-row {
+    flex-direction: column;
+  }
+  
+  .btn-primary {
+    width: 100%;
+    margin-top: 16px;
+    justify-content: center;
+  }
+}
+
+/* Animation Classes */
+.auth-side-content,
+.leaderboard-header {
+  animation: fadeDown 0.75s ease both;
+}
+
+.auth-card,
+.leaderboard-tabs,
+.leaderboard-add-form,
+.leaderboard-card {
+  animation: fadeUp 0.8s ease both;
+}
+
+.auth-side-logo,
+.login-logo img,
+.register-logo img,
+.forgot-logo img,
+.reset-logo img,
+.leaderboard-user-image img,
+.edit-modal-icon img {
+  animation: softFloat 3s ease-in-out infinite;
+}
+
+/* Keyframes */
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes softFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: left;
+  }
+  50% {
+    background-position: right;
+  }
+  100% {
+    background-position: left;
+  }
+}
